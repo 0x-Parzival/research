@@ -1,0 +1,6 @@
+pdf_images/
+pdf_sections.json
+pdf_images.json
+pdf_full_text.txt
+pdf_content.txt
+*.py
